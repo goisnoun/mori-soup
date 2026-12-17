@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>森のどうぶつとおいしいスープ</title>
-<meta name="description" content="2010年に描いた絵本を、オリジナル版・リバイバル版（中間）・着ぐるみ版の3つの絵で読める絵本ページです。">
+<meta name="description" content="2010年に描いた絵本を、着ぐるみ版とオリジナル版の2つの絵で読める絵本ページです。">
 <meta property="og:title" content="森のどうぶつとおいしいスープ">
-<meta property="og:description" content="16年前に描いた絵本を、AIと一緒にリバイバル。3つの版を切り替えて読めます。">
+<meta property="og:description" content="16年前に描いた絵本を、AIと一緒にリバイバル。2つの版を切り替えて読めます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://goisnoun.github.io/mori-soup/">
 <meta property="og:image" content="https://goisnoun.github.io/mori-soup/assets/ogp.png">
@@ -21,15 +21,15 @@
   gtag('config', 'G-J3DWTGE2VK');
 </script>
 <style>
-*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:#f7efe2;color:#3d2c1e;line-height:1.8}
-header{text-align:center;padding:20px 16px 4px}h1{font-size:clamp(22px,5vw,36px);margin:0 0 4px}.sub{color:#8a6d4f;font-size:14px;margin:0}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:#e8f3e4;color:#33402f;line-height:1.8}
+header{text-align:center;padding:20px 16px 4px}h1{font-size:clamp(22px,5vw,36px);margin:0 0 4px;color:#2f5d3a}.sub{color:#5b7a5e;font-size:14px;margin:0}
 main{max-width:860px;margin:0 auto;padding:12px 16px 110px}
 .versions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
-.versions button,.toolbtn{border:2px solid #c98f4e;background:#fff8ec;color:#6b4420;border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;font-family:inherit}
+.versions button,.toolbtn{border:2px solid #4f8a5b;background:#fff;color:#2f5d3a;border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;font-family:inherit}
 .versions small{font-size:inherit}
 .versions button.on{background:#e8890c;border-color:#e8890c;color:#fff;font-weight:bold}
-.stage{background:#fffdf7;border:2px solid #ecd9ba;border-radius:18px;padding:14px;box-shadow:0 4px 18px rgba(120,80,30,.12)}
-.pageno{text-align:center;color:#8a6d4f;font-size:14px;margin:2px 0 10px}
+.stage{background:#fffdf7;border:2px solid #d3e5cc;border-radius:18px;padding:14px;box-shadow:0 6px 22px rgba(40,80,45,.14)}
+.pageno{text-align:center;color:#5b7a5e;font-size:14px;margin:2px 0 10px}
 .imgwrap{position:relative;overflow:hidden;border-radius:12px;background:#fff;touch-action:pan-y;width:100%;margin:0 auto}
 .imgwrap img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
 .imgwrap .top{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:top}
@@ -39,18 +39,16 @@ input[type=range]{width:100%;margin:12px 0 0;accent-color:#e8890c}
 .tools{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}
 .story{background:#fff8ec;border-radius:14px;padding:18px 20px;margin-top:16px;font-size:17px;white-space:pre-wrap}
 .story:empty{display:none}
-nav.bottom{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,236,.96);border-top:2px solid #ecd9ba;display:flex;gap:10px;justify-content:center;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:10}
-nav.bottom button{white-space:nowrap;border:2px solid #c98f4e;background:#fff;color:#6b4420;border-radius:999px;padding:10px 26px;font-size:16px;cursor:pointer;font-family:inherit}
+nav.bottom{position:fixed;left:0;right:0;bottom:0;background:rgba(246,251,244,.96);border-top:2px solid #d3e5cc;display:flex;gap:10px;justify-content:center;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:10}
+nav.bottom button{white-space:nowrap;border:2px solid #4f8a5b;background:#fff;color:#2f5d3a;border-radius:999px;padding:10px 26px;font-size:16px;cursor:pointer;font-family:inherit}
 nav.bottom button:disabled{opacity:.35;cursor:default}
-nav.bottom .pos{min-width:74px;text-align:center;color:#8a6d4f;font-size:14px}
+nav.bottom .pos{min-width:74px;text-align:center;color:#5b7a5e;font-size:14px}
 .grid{display:none;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin-top:16px}
 .grid.open{display:grid}
-.grid button{border:2px solid #ecd9ba;background:#fff;border-radius:12px;padding:6px;cursor:pointer;font-family:inherit;color:#6b4420}
+.grid button{border:2px solid #d3e5cc;background:#fff;border-radius:12px;padding:6px;cursor:pointer;font-family:inherit;color:#2f5d3a}
 .grid button.on{border-color:#e8890c}
 .grid img{width:100%;height:74px;object-fit:cover;border-radius:8px;display:block}
-section.note{margin-top:34px;background:#fffdf7;border:2px solid #ecd9ba;border-radius:18px;padding:20px 22px}
-section.note h2{font-size:20px;margin:0 0 10px}section.note li{margin:6px 0}
-footer{text-align:center;color:#8a6d4f;font-size:13px;padding:24px 16px 8px}
+footer{text-align:center;color:#5b7a5e;font-size:13px;padding:24px 16px 8px}
 @media (max-width:600px){
 header{padding:10px 12px 0}h1{font-size:20px;line-height:1.35}.sub{font-size:12px;line-height:1.5}
 main{padding:8px 10px 96px}
@@ -70,13 +68,12 @@ nav.bottom .pos{min-width:56px}
 <body>
 <header>
 <h1>森のどうぶつとおいしいスープ</h1>
-<p class="sub">2010年に描いた絵本を、3つの絵で読みくらべられます</p>
+<p class="sub">2010年に描いた絵本を、2つの絵で読みくらべられます</p>
 </header>
 <main id="book">
 <div class="versions" role="tablist">
+<button data-v="kigurumi" class="on">着ぐるみ版</button>
 <button data-v="original">オリジナル版<small>（2010年）</small></button>
-<button data-v="revival" class="on">リバイバル版<small>（中間）</small></button>
-<button data-v="kigurumi">着ぐるみ版</button>
 </div>
 <div class="stage">
 <p class="pageno" id="pageno"></p>
@@ -93,16 +90,6 @@ nav.bottom .pos{min-width:56px}
 <div class="grid" id="grid"></div>
 <div class="story" id="story"></div>
 </div>
-<section class="note">
-<h2>3つの版について（AI研究メモ）</h2>
-<ul>
-<li><b>オリジナル版（2010年）</b>：16年前に手描きした絵そのままです。</li>
-<li><b>リバイバル版（中間）</b>：色鉛筆の線とゆる感は残しつつ、影と立体感を少し足した版です。本命はこちら。</li>
-<li><b>着ぐるみ版</b>：フェルトの着ぐるみ・ぬいぐるみ質感にした版です。かわいいけれど、元のゆる感は消えやすいことが分かりました。</li>
-<li>男爵の目は「逆さ半円の白眼」で、オリジナルと同じ小ささ（顔幅の約1/8）が正解。大きくするとバランスが崩れます。</li>
-<li>「⇄ くらべる」で、オリジナルとAI版をスライダーで重ねて見られます。</li>
-</ul>
-</section>
 <footer>森のどうぶつとおいしいスープ（2010年作／2026年リバイバル）</footer>
 </main>
 <nav class="bottom">
@@ -113,7 +100,7 @@ nav.bottom .pos{min-width:56px}
 <script>
 const TEXTS=["ここはたくさんの動物たちが住む森。\r\n\n季節は秋にさしかかろうとしているところ。\r\n\n夏が終わり寂しいけど、寒い冬を迎えるのは嫌だけど、\n森の動物たちが楽しみにしているものがあります。\r\n\nそれは人間がつくるおいしいおいしい金のスープ。", "そんな森に住む、たまねぎ好きの人間、男爵。\r\n\r\n男爵はどうも動物たちが好きではないようです。\r\n\r\n動物たちが近寄ろうとしても、話しかけようとしても･･･\r\n\r\n無視したり、悪口をいったり･･･、\r\n\r\nいつしか森の動物たちはそんな意地悪な行動をする男爵に会うと、\r\n\r\n泣いてしまうようになりました。\r\n\r\n「フン！まさにワシがタマネギということか。」\r\n\r\n\r\n\r\n\n\r\nそんなある日、男爵がたくさんのたまねぎを運んで歩いてました。", "タマネギ男爵は運んできたたくさんのたまねぎをぐつぐつと煮込み\r\nスープをつくりました。\r\nその輝きはまさに黄金色。森で人気の金のスープ。\r\n今年もおいしくできたようです。\r\nところが、動物たちが嫌いなタマネギ男爵は全部自分で飲もうとしています。\r\n「残念だが今年は森の動物たちにびた一文やらん！」", "いい匂い。いい匂い。\n\n\r\n匂いにつられてやってきた動物は金のスープに大喜び。\r\n\n\r\n今年も金のスープを飲みたいぞ。\r\n\n\r\nだけど、いじわるタマネギ男爵のせいで飲めません。", "おいしそう。おいしそう。\n\n\r\n話を聞いた他の森の動物たちは大喜び。\r\n\n\r\n今年も金のスープを飲みたいぞ。\r\n\n\r\nだけど、いじわるタマネギ男爵が飲ませません。\r\n\n\r\nどうしよ。どうしよ。", "そこで森のねずみはタマネギ男爵にある相談を持ちかけました。\n\n\r\n「この金のスープは私の持っているこのチーズとよくあいますよ。」\n\n\r\n想像するだけでおいしそうな感じ。\n\n\r\nタマネギ男爵もまんざらではありません。\r\n\r\n\r\n\n\r\n「ほほぉう、さしづめオニオングラタンスープといった感じか。」", "タマネギ男爵は仕方なく、森のねずみに金のスープを飲ませてあげることにしました。\r\n「うまーーーーー！！！！！」\r\n「チューーーーー！！！！！」\r\nタマネギ男爵はチーズを入れて、おいしい金のスープがさらにおいしくなってご満悦。\r\n「何かを入れてみるのも悪くないもんだ」", "それを見て、今度は森のうさぎが相談にきました。\n\n\r\n「ダンナ、あっしの好きなニンジンも結構いけますよ。\r\n\n\r\nしゃきしゃき歯ごたえがスープにあいまっせ」\r\n\n\r\n今年から体調に気にするようになったタマネギ男爵はまんざらではない様子。\r\n\n\r\n「ニンジンは健康にいいからな。」", "タマネギ男爵は森のうさぎに金のスープを飲ませてあげることにしました。\r\n「チューーーー！！！！！」\r\n「（うさぎの鳴き声わからないから）ピョンピョーン！！！！！」\r\nそれを見て、今度は森のくまさんが相談にきました。\r\n「あのー、僕もスープにあう好物をもってきんだげど。。。」\r\nタマネギ男爵は思いました。\r\n「くまさんの好物といえば魚だな。味に深みが出て、これもよいかもな。」", "「はちみつハニーだプ〜〜。」\n\n\r\n「そっちかいな！！！！」\r\n\n\r\nすかさずツッこむタマネギ男爵。\r\n\n\r\n「これをスープに入れてもきっとおいしくない。他に何もないなら帰りたまえ。」\r\n\n\r\n動物が嫌いなタマネギ男爵はくまさんを追い払します。\r\n\n\r\nところがー、くまさんがー、あとからー、ついて来きます。", "すかさず、他の森の動物たちがフォローにやってきました。\n\n\r\n「でしたら、デザートにいかがっすか！！！！」\r\n\n\r\n森のさるさんのバナナ、森のとりさんのベリー、森のしまりすさんのくるみ。\r\n\n\r\nくまさんのはちみつがスープにあわなくても、\r\n\n\r\nみんなの好物が一緒になれば\r\n\n\r\nおいしいデザートになっちゃうんだ！\r\n\n\r\n森の動物たちの素晴らしい連携プレー。\r\n\n\r\nタマネギ男爵はこの動物たちにも金のスープを飲ませてあげることにしました。", "それを見て今度は森のぶたさんと森のやぎさんがやってきました。\r\n「僕たち何も持ってないけど金のスープ飲みたいよ。」\r\n\r\n「メ〜〜〜〜〜」\r\n\r\n森の動物とはビジネスライクに接するタマネギ男爵にとって\r\n\r\nメリットがない取引には応じません。\r\n\r\n「持たねえ豚はただの豚だ。」\r\n\r\n意地悪なタマネギ男爵はそういい、追い返しました。", "すかさず、森のぶたさんがフォローしました。\n\n\r\n「実はこのヤギ公、スープと同じく紙も好物でして･･･」\n\n\r\n森のヤギさんの口には女性の写真が咥えられています。\n\n\r\nタマネギ男爵が慌てていいました。\n\n\r\n「わかった、金のスープを飲んでいいからその写真を返してくれ」\n\n\r\n森の動物たちの最低な連携プレー。\n\n\r\nタマネギ男爵はしぶしぶこの動物たちにも金のスープを飲ませてあげることにしました。", "いつも金のスープを作っては森の動物たちに振舞っていたのは\n\n\r\nタマネギ男爵の奥さんでした。\r\n\n\r\n厳しい冬の準備をする森の動物たちにとって、\r\n\n\r\nこの金のスープは何よりのパワーになっていました。\r\n\n\r\nそして森の動物たちは知ってました。\r\n\n\r\n奥さんが亡くなってから、タマネギ男爵は意地悪になってしまったことを。\r\n\n\r\nいつしか森の動物たちはそんな意地悪な行動をするタマネギ男爵を見ると、\r\n\n\r\nかわいそうで泣いてしまうようになったのです。\r\n\n\r\n「見ると涙が出る。これじゃ本当にたまねぎだよ･･･。」\n\nこうして手段を選ばないぶた野郎はスープの前まで進み、\n\n\r\n森の動物仲間にいいました。\r\n\n\r\n「いいか押すなよ。絶対押すなよ。」\r\n\n\r\n森の動物たちはフリかどうか真剣に悩みました。\r\n\r\n\n\r\nですが、いずれにせよ共通して動物みんなが思ったことがあります。\r\n\r\n\n\r\n「なんていうか、その・・・、\r\n\r\n\n\r\nおいしそうだな･･･。」", "タマネギ男爵は奥さんの命日の今日、\n\n\r\n奥さんのスープが飲みたくて、\r\n\n\r\n奥さんにスープを飲ませたくて、\r\n\n\r\n一生懸命に金のスープを作っていたのです。\r\n\n\r\nタマネギ男爵と森の動物たちは男爵が作った金のスープを持って\r\n\n\r\n奥さんのお墓に向かいました。\r\n\n\r\nそしてタマネギ男爵は途中、動物たちに謝りました。\r\n\n\r\n「みんないままで意地悪してごめんね。\r\n\r\n\n\r\n僕のスープは奥さんのスープほどおいしくない。\r\n\n\r\n自信がなく、みんなに飲まれるのが怖くて、\r\n\n\r\n意地悪してみんなを遠ざけてたんだ。」\r\n\n\r\nさらに男爵はいいました。\r\n\n\r\n「そして、僕はタマネギではなくて、どっちかというと\r\n\r\n\n\r\n島らっきょうなんだ。」", "奥さんのお墓にたどり着くとそこは・・・、\n\n\r\nきれいなお花やおいしそうなお供え物でいっぱいでした。\r\n\n\r\n動物たちも金のスープを振舞ってくれた奥さんへ\r\n\n\r\n感謝の気持ちをこめて交代で毎日お墓をきれいにしてくれていたのです。\r\n\n\r\nそして、命日の今日はいろんな動物たちがお墓に来て\r\n\n\r\nお供え物を置いていってくれたのです。\r\n\n\r\n「あっしらみんな、たま･･･、島さんの奥さんが好きなんや」\r\n\r\n\n\r\nたまねぎ改め島らっきょう男爵は感動しました。", "早速、たまねぎ改め島らっきょう男爵が作った金のスープを\n\n\r\n奥さんのお墓の前におきました。\r\n\n\r\n「おまえが作ったスープには負けるかもしれないが、\r\n\n\r\n動物たちと一緒に作った新しい金のスープだ。」\r\n\n\r\nするとそこにきのこが数本生えているのを見つけました。\r\n\r\n\n\r\nこのみんなで作った新しいスープの具材に加えてと、\r\n\n\r\n奥さんからの贈り物のような気がしてなりません。", "きのこを手にとると、みるみるうちに元気とやる気が出てきました。\r\n「おまえは、人や動物を元気にしてくれる不思議な力があるんだな。」\r\n心も体も一回り大きくなった気分の島らっきょう男爵。\r\nまさにスーパー島さんです。\r\n「ありがとう、おまえ。\r\n僕はようやく動物たちと仲良くすることができた。\r\nおまえの作った金のスープを、森の動物たちと一緒に\r\n僕がしっかり受け継いでいくよ」", "こうして「森の社長・島さん」と慕われるようになった男爵。\n\n\r\n次の日。\r\n\n島さんはスープを暖め始め、奥さんからの贈り物を加えると\n\r\n森の動物たちはその匂いに引き寄せられるように\n列を作って並びはじめました。\r\n\n\r\n奥さんからの贈り物が加わった新作スープは\n森の動物たちに大好評でした。\r\n\n\r\n「濃厚かつ繊細な味わい」 \n\n\r\n「これなら並んでも食べたい」\r\n\r\n\n\r\n「細麺にあいそう、替え玉したい」\r\n\r\n\n\r\nと森の動物たちは大喜びでした。\r\n\r\n\n\r\nそして、島さんもそんな動物たちを見て喜びました。\r\n\n\r\nただ、その中で浮かない様子の動物が一匹。\r\n\n\r\n「みんなの感想が、豚骨スープぽいんですが！？\r\n\r\n\nでも、ま、いいか。\nネタ的に『おいしい』ということで整いました。」\r\n\n\r\n最後には豚さんもドヤ顔です。\r\n\n\r\n季節はこれから厳しい冬を迎えますが、\r\n\n島さんが作ったおいしい金のスープで、\r\n\n\r\n一足早い春を迎えていました。", ""];
 const TOTAL=22; // 表紙 + 20ページ + おしまい
-let page=0, version='revival', compare=false;
+let page=0, version='kigurumi', compare=false;
 const pad=n=>String(n).padStart(2,'0');
 function src(v,p){
   if(p===0) return v==='original'?'assets/cover/cover-original.jpg':'assets/cover/cover-'+v+'.webp';
@@ -125,7 +112,7 @@ const $=id=>document.getElementById(id);
 function render(scroll){
   $('base').src=src(version,page);
   $('base').alt=label(page);
-  const other=version==='original'?'revival':'original';
+  const other=version==='original'?'kigurumi':'original';
   $('top').src=src(other,page);
   $('top').hidden=!compare; $('divider').hidden=!compare; $('slider').hidden=!compare;
   if(compare) setClip(+$('slider').value);
